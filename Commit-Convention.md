@@ -3,7 +3,7 @@
 기본적으로 Commit은 아래와 같은 형식을 따라서 작성합니다.
 
 ```
-[#issue] <type>: <subject> 
+<type> [#issue]: <subject> 
 <BLANK LINE>
 <body>
 <BLANK LINE>
