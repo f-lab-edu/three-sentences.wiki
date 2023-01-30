@@ -1,0 +1,1 @@
+[Three-Sentences ERD Link](https://app.diagrams.net/#G1xfMaeYJ0kZ-F6arXniS3r2ANLAYoCKB6)
